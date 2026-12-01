@@ -52,7 +52,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .lead { font-size: 19px; color: var(--tinta-2); max-width: 36em; }
 .num { font-variant-numeric: tabular-nums; }
 
-.wrap { width: 100%; max-width: 1180px; margin-inline: auto; padding-inline: var(--gutter); }
+.wrap { width: 100%; max-width: 1240px; margin-inline: auto; padding-inline: var(--gutter); }
 .skip { position: absolute; left: -9999px; top: 8px; background: var(--tinta); color: var(--crema); padding: 12px 18px; border-radius: 999px; z-index: 20; }
 .skip:focus { left: var(--gutter); }
 
@@ -162,7 +162,7 @@ section { scroll-margin-top: 80px; }
 
 /* Bloque de redes */
 .social { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--s4); justify-items: center; }
-.post { border-radius: var(--r-hero); padding: var(--s5); display: flex; flex-direction: column; justify-content: space-between; gap: var(--s6); aspect-ratio: 3 / 2; max-width: 560px; width: 100%; }
+.post { border-radius: var(--r-hero); padding: var(--s5); display: flex; flex-direction: column; justify-content: space-between; gap: var(--s6); aspect-ratio: 4 / 3; max-width: 560px; width: 100%; }
 .post-a { background: var(--mantequilla); }
 .post-b { background: var(--tinta); color: var(--crema); }
 .post h2 { font-size: clamp(2.1rem, 6.4vw, 3.5rem); letter-spacing: -0.045em; line-height: 0.98; }
@@ -251,7 +251,7 @@ section { scroll-margin-top: 80px; }
   .section { padding-block: var(--s8); }
   .rules { grid-template-columns: repeat(4, 1fr); }
   .social { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .post p { font-size: clamp(2rem, 3.4vw, 3rem) !important; }
+  .post p { font-size: clamp(2.4rem, 4.2vw, 3.7rem) !important; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
@@ -418,3 +418,58 @@ section { scroll-margin-top: 80px; }
 .menu nav a:hover, .menu nav a:focus-visible { background: var(--hundido); }
 @media (min-width: 720px) { .menu { display: none; } }
 @media (max-width: 359px) { .t-display { font-size: 2.2rem; } }
+
+/* ---- Revisión de la portada y de los pasos ---- */
+.device { font-size: 12px; }
+.scr .sub { font-size: 11.5px; }
+.tile b, .mini-card b { font-size: 12.5px; }
+.tile small { font-size: 10.5px; }
+.pill { font-size: 11.5px; min-height: 28px; }
+.mini-btn { font-size: 12px; min-height: 36px; }
+.note { font-size: 11px; }
+
+/* Los cuatro pasos alinean título, texto y pantalla en filas comunes */
+@media (min-width: 720px) {
+  .steps { grid-template-rows: auto auto 1fr; row-gap: 0; column-gap: var(--s5); }
+  .step { grid-row: span 3; display: grid; grid-template-rows: subgrid; row-gap: var(--s3); align-content: start; }
+  .step .device { max-width: none; }
+}
+
+/* Portada: titular grande y un escenario que abraza al teléfono */
+@media (min-width: 980px) {
+  .hero { padding-block: var(--s6) var(--s7); }
+  .hero .wrap { grid-template-columns: 6fr 5fr; gap: var(--s7); align-items: center; }
+  .hero h1 { font-size: clamp(2.8rem, 4.3vw, 4.4rem); }
+  .stage { max-width: 440px; padding-bottom: 44px; }
+  .device.xl { max-width: 330px; margin: 30px auto; }
+  .float-prop { left: -34px; right: auto; bottom: 100px; width: 192px; }
+  .float-chip { left: auto; right: -22px; top: 44%; }
+  .float-cat { left: 20px; right: auto; top: -14px; }
+}
+.price-note .tag-dest { margin-right: 8px; vertical-align: middle; }
+.plans { align-items: start; }
+
+/* Escenario de la portada, versión ordenada: chips sobre el borde, propuesta debajo del teléfono */
+.device.xl .scr { padding-bottom: 22px; }
+@media (min-width: 980px) {
+  .hero .wrap { grid-template-columns: 7fr 5fr; gap: var(--s6); }
+  .hero h1 { font-size: clamp(2.8rem, 3.9vw, 3.5rem); }
+  .stage { max-width: 440px; padding-bottom: 44px; }
+  .stage::before { inset: 0 0 44px; }
+  .device.xl { max-width: 330px; margin: 44px auto 118px; }
+  .float-cat { left: 26px; right: auto; top: -14px; }
+  .float-chip { left: auto; right: 26px; top: -14px; }
+  .float-prop { left: 50%; right: auto; bottom: 62px; width: 230px; transform: translateX(-50%); }
+}
+@media (min-width: 980px) and (prefers-reduced-motion: no-preference) {
+  .float-prop { animation: flota-c 7s ease-in-out infinite; }
+  @keyframes flota-c { 0%, 100% { transform: translateX(-50%) translateY(0); } 50% { transform: translateX(-50%) translateY(-8px); } }
+}
+@media (min-width: 980px) {
+  .device.xl { margin: 44px auto 140px; }
+  .float-prop { bottom: 52px; }
+}
+@media (max-width: 719px) {
+  .device.xl { margin: 64px auto 132px; }
+  .float-prop { bottom: 46px; }
+}
