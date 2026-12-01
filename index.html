@@ -47,6 +47,16 @@
         <a href="#preguntas">Preguntas</a>
         <a href="#estado">Estado</a>
       </nav>
+      <details class="menu">
+        <summary aria-label="Abrir el menú">Menú</summary>
+        <nav aria-label="Principal (celular)">
+          <a href="#como">Cómo funciona</a>
+          <a href="#negocios">Para negocios</a>
+          <a href="#precio">Precio</a>
+          <a href="#preguntas">Preguntas</a>
+          <a href="#estado">Estado</a>
+        </nav>
+      </details>
       <a class="btn btn-sm" href="#como">Ver cómo funciona</a>
     </div>
   </header>
@@ -59,8 +69,9 @@
           <h1 id="titulo" class="t-display">Conecta lo que necesitas con quien puede hacerlo posible.</h1>
           <p class="lead">Reserva en barberías, salones, spas y clínicas, o publica un trabajo y recibe precios.</p>
           <div class="cta-row">
-            <a class="btn btn-wa" href="https://wa.me/WHATSAPP_PENDIENTE?text=Hola%2C%20tengo%20un%20negocio%20en%20Santiago%20y%20quiero%20probar%20Cupo" rel="noopener">¿Tienes un negocio en Santiago? Buscamos 5 para el piloto</a>
-            <a class="btn-link" href="#como">Ver cómo funciona</a>
+            <a class="btn" href="#como">Ver cómo funciona</a>
+            <a class="btn-link" href="#negocios">Tengo un negocio</a>
+            <!-- PILOTO (activar cuando haya número): <a class="btn btn-wa" href="https://wa.me/NUMERO?text=Hola%2C%20tengo%20un%20negocio%20en%20Santiago%20y%20quiero%20probar%20Cupo" rel="noopener">¿Tienes un negocio en Santiago? Buscamos 5 para el piloto</a> -->
           </div>
         </div>
 
@@ -274,9 +285,7 @@
           </div>
         </div>
 
-        <div class="cta-row" style="margin-top:var(--s6)">
-          <a class="btn btn-wa" href="https://wa.me/WHATSAPP_PENDIENTE?text=Hola%2C%20tengo%20un%20negocio%20en%20Santiago%20y%20quiero%20probar%20Cupo" rel="noopener">¿Tienes un negocio en Santiago? Buscamos 5 para el piloto</a>
-        </div>
+        <!-- PILOTO (activar cuando haya número): <div class="cta-row" style="margin-top:var(--s6)"><a class="btn btn-wa" href="https://wa.me/NUMERO?text=Hola%2C%20tengo%20un%20negocio%20en%20Santiago%20y%20quiero%20probar%20Cupo" rel="noopener">¿Tienes un negocio en Santiago? Buscamos 5 para el piloto</a></div> -->
       </div>
     </section>
 
@@ -337,7 +346,7 @@
           <details><summary>¿Cómo cobro hoy, si no hay pagos en línea?</summary><p>El pago se hace en el local o como el negocio acuerde con su cliente. Los pagos en línea llegarán cuando se conecten; todavía no hay fecha.</p></details>
           <details><summary>¿Qué pasa con mis datos?</summary><p>Esta página no recoge ninguno. En la app solo se piden los necesarios para reservar o publicar un trabajo, y nadie ve tu dirección hasta que eliges una propuesta. Los textos de privacidad definitivos están pendientes de revisión legal.</p></details>
           <details><summary>¿Puedo usar solo la agenda?</summary><p>Sí. «Solo mi agenda» saca tu negocio del marketplace: tus clientes reservan con tu enlace, con o sin cuenta.</p></details>
-          <details><summary>¿Cuándo abre?</summary><p>Todavía no hay fecha. Hoy buscamos 5 negocios de Santiago para el piloto.</p></details>
+          <details><summary>¿Cuándo abre?</summary><p>Todavía no hay fecha de apertura. Cuando la haya, esta página lo dirá.</p></details>
         </div>
       </div>
     </section>
@@ -380,8 +389,9 @@
     <section class="closing" aria-labelledby="cierre-titulo">
       <div class="wrap reveal">
         <h2 id="cierre-titulo" class="t-display" style="font-size:clamp(2.2rem,7vw,4.2rem)">Cupo todavía no abre.</h2>
-        <p>Aún no hay fecha de apertura. Hoy buscamos 5 negocios de Santiago para el piloto.</p>
-        <div class="cta-row"><a class="btn btn-wa" href="https://wa.me/WHATSAPP_PENDIENTE?text=Hola%2C%20tengo%20un%20negocio%20en%20Santiago%20y%20quiero%20probar%20Cupo" rel="noopener">¿Tienes un negocio en Santiago? Buscamos 5 para el piloto</a></div>
+        <p>Aún no hay fecha de apertura. Cuando abra, esta página lo dirá.</p>
+        <div class="cta-row"><a class="btn btn-outline" href="#top">Volver al inicio</a></div>
+        <!-- PILOTO (activar cuando haya número): reemplaza el botón anterior por <a class="btn btn-wa" href="https://wa.me/NUMERO?text=Hola%2C%20tengo%20un%20negocio%20en%20Santiago%20y%20quiero%20probar%20Cupo" rel="noopener">¿Tienes un negocio en Santiago? Buscamos 5 para el piloto</a> y el texto «Hoy buscamos 5 negocios de Santiago para el piloto.» -->
       </div>
     </section>
   </main>
@@ -390,9 +400,13 @@
     <div class="wrap">
       <a class="brand" href="#top" aria-label="Cupo, ir al inicio"><span class="brand-mark" aria-hidden="true"></span>cupo</a>
       <p>Cupo es un producto de <a href="https://lozan0-is.github.io">AKAI Creative Intelligence Studio</a> · Santiago.</p>
-      <p>Proyecto en desarrollo. Las capturas y pantallas muestran datos de ejemplo, no negocios ni clientes reales. Esta página no usa cookies ni analítica y no pide ningún dato. El botón del piloto abre WhatsApp.</p>
+      <p>Proyecto en desarrollo. Las capturas y pantallas muestran datos de ejemplo, no negocios ni clientes reales. Esta página no usa cookies ni analítica y no pide ningún dato.</p>
       <p>Tipografía Bricolage Grotesque, con licencia SIL Open Font License.</p>
     </div>
   </footer>
+  <script>
+    // El menú del celular se cierra al elegir un destino.
+    document.querySelectorAll(".menu a").forEach(function (a) { a.addEventListener("click", function () { a.closest("details").removeAttribute("open"); }); });
+  </script>
 </body>
 </html>

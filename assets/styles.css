@@ -403,5 +403,18 @@ section { scroll-margin-top: 80px; }
 }
 
 .on-tinta .rule, .on-tinta .rule h3, .on-tinta .rule p { color: var(--tinta); }
-/* Botón del piloto por WhatsApp: oculto hasta tener el número. Para activarlo, cambia WHATSAPP_PENDIENTE en index.html y borra esta regla. */
-.btn-wa { display: none; }
+
+/* Titular de la portada: 3 líneas en escritorio */
+@media (min-width: 980px) {
+  .hero .wrap { grid-template-columns: 6fr 6fr; }
+  .hero h1 { font-size: clamp(2.6rem, 3.9vw, 3.1rem); max-width: none; }
+}
+/* Menú de celular (sin JavaScript) */
+.menu { position: relative; }
+.menu summary { list-style: none; cursor: pointer; min-height: 44px; display: inline-flex; align-items: center; padding: 0 18px; border-radius: 999px; border: 1.5px solid var(--tinta); font-weight: 600; font-size: 15px; }
+.menu summary::-webkit-details-marker { display: none; }
+.menu nav { position: absolute; right: 0; top: calc(100% + 8px); min-width: 220px; background: var(--blanco); border: 1px solid var(--linea); border-radius: 24px; padding: 8px; display: grid; z-index: 30; }
+.menu nav a { min-height: 48px; display: flex; align-items: center; padding: 0 16px; border-radius: 16px; text-decoration: none; font-weight: 600; }
+.menu nav a:hover, .menu nav a:focus-visible { background: var(--hundido); }
+@media (min-width: 720px) { .menu { display: none; } }
+@media (max-width: 359px) { .t-display { font-size: 2.2rem; } }
