@@ -75,21 +75,18 @@
           </div>
         </div>
 
-        <div class="stage">
-          <!-- 03 Inicio -->
-          <div class="device xl" role="img" aria-label="Pantalla de inicio de la app de Cupo: saludo «¡Hola, Laura!», filtros Hoy, Mañana y Todos, la tarjeta granate «Tu próxima cita: Corte y barba a las 10:45 en Barbería Dos Tijeras» y una propuesta de RD$ 1,450 con el botón Aceptar.">
-            <div class="scr">
-              <div class="scr-top"><span class="pill">Modo Cliente</span><span style="display:flex;gap:6px;align-items:center"><span class="ic"><svg viewBox="0 0 24 24"><path d="M10.268 21a2 2 0 0 0 3.464 0"/><path d="M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326"/></svg></span><span class="avatar bg-rubor" style="border-radius:50%;width:30px;height:30px">LD</span></span></div>
-              <p class="sub">Lunes, 23 de noviembre · 1 cita hoy</p>
-              <h4>¡Hola, Laura!</h4>
-              <div class="row"><span class="pill on">Hoy</span><span class="pill">Mañana</span><span class="pill">Todos</span></div>
-              <div class="next"><span class="eyebrow">Tu próxima cita</span><div class="row2"><div><b>Corte y barba</b><br><small>Barbería Dos Tijeras · Naco</small></div><span class="hora">10:45</span></div></div>
+        <div class="stage-slot">
+          <div class="slotboard" role="img" aria-label="Agenda de un día en Barbería Dos Tijeras: 09:00, 10:00 y 11:30 reservados y un cupo libre a las 10:45 que se llena con «Corte y barba, RD$ 500».">
+            <p class="sb-head"><span>Lunes 23</span><span>Barbería Dos Tijeras</span></p>
+            <div class="sb-row"><b>09:00</b><span class="sb-taken">Reservado</span></div>
+            <div class="sb-row"><b>10:00</b><span class="sb-taken">Reservado</span></div>
+            <div class="sb-row sb-free-row">
+              <b>10:45</b>
+              <span class="sb-slot"><span class="sb-label">Cupo libre</span><span class="sb-fill"><span>Corte y barba</span><span class="num">RD$ 500</span></span></span>
             </div>
+            <div class="sb-row"><b>11:30</b><span class="sb-taken">Reservado</span></div>
           </div>
-          <div class="float float-cat" aria-hidden="true"><span class="chip-cat"><svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="3"/><path d="M8.12 8.12 12 12"/><path d="M20 4 8.12 15.88"/><circle cx="6" cy="18" r="3"/><path d="M14.8 14.8 20 20"/></svg>Belleza</span></div>
-          <div class="float float-chip" aria-hidden="true"><span class="chip-state">Disponible hoy</span></div>
-          <div class="float float-prop" role="img" aria-label="Tarjeta de propuesta: RD$ 1,450 y el botón Aceptar."><div class="prop"><header>Propuesta</header><div><b>RD$ 1,450</b><span class="mini-btn ink">Aceptar</span></div></div></div>
-          <span class="cap">App móvil en pruebas · datos de ejemplo</span>
+          <p class="cap">Ejemplo de agenda · datos de ejemplo</p>
         </div>
       </div>
     </section>
@@ -138,7 +135,7 @@
               <p>Un profesional en concreto o cualquiera que tenga hueco.</p>
               <div class="device" role="img" aria-label="Selector de profesional con las opciones «Cualquiera», «Luis» y «Andrés».">
                 <div class="scr">
-                  <h4>¿Con quién?</h4>
+                  <p class="h">¿Con quién?</p>
                   <p class="sub">Con cualquier profesional.</p>
                   <div class="row"><span class="pill on">Cualquiera</span><span class="pill">Luis</span><span class="pill">Andrés</span></div>
                 </div>
@@ -149,7 +146,7 @@
               <p>Solo salen los horarios que de verdad están libres.</p>
               <div class="device" role="img" aria-label="Selector de día y hora: lunes 23 a jueves 26 y los horarios 09:00, 10:00 y 11:30.">
                 <div class="scr">
-                  <h4>¿Cuándo?</h4>
+                  <p class="h">¿Cuándo?</p>
                   <div class="row"><span class="daypill on">lun<b>23</b></span><span class="daypill">mar<b>24</b></span><span class="daypill">mié<b>25</b></span><span class="daypill">jue<b>26</b></span></div>
                   <div class="row"><span class="pill">09:00</span><span class="pill on">10:00</span><span class="pill">11:30</span></div>
                 </div>
@@ -193,7 +190,7 @@
               <p>Cada una con su precio y su mensaje, ordenadas de menor a mayor precio.</p>
               <div class="device" role="img" aria-label="Dos propuestas: Spa Brisa Marina por RD$ 2,800 y Barbería Dos Tijeras por RD$ 3,200, ambas con «Aún sin reseñas».">
                 <div class="scr">
-                  <h4>Propuestas (2)</h4>
+                  <p class="h">Propuestas (2)</p>
                   <div class="tile"><span class="avatar bg-mantequilla">SB</span><span><b>Spa Brisa Marina</b><small>Aún sin reseñas</small></span><span class="price">RD$ 2,800</span></div>
                   <div class="tile"><span class="avatar bg-lila">BD</span><span><b>Barbería Dos Tijeras</b><small>Aún sin reseñas</small></span><span class="price">RD$ 3,200</span></div>
                 </div>
@@ -225,23 +222,6 @@
       </div>
     </section>
 
-    <section class="section reveal" aria-labelledby="redes-titulo" style="padding-top:0">
-      <div class="wrap">
-        <h2 id="redes-titulo" class="eyebrow" style="margin-bottom:16px">Así hablamos</h2>
-        <div class="social">
-          <div class="post post-a">
-            <p class="t-display" style="font-size:clamp(2.1rem,6.4vw,3.5rem)">¿Se te dañó algo? Publícalo y te llegan precios.</p>
-            <span class="brand" aria-label="cupo"><span class="brand-mark" aria-hidden="true"></span>cupo</span>
-          </div>
-          <div class="post post-b">
-            <p class="t-display" style="font-size:clamp(2.1rem,6.4vw,3.5rem)">Reserva tu cupo en segundos.</p>
-            <span class="brand" aria-label="cupo"><span class="brand-mark" aria-hidden="true"></span>cupo</span>
-          </div>
-        </div>
-        <p class="caption" style="text-align:center">Ejemplo de cómo se ve Cupo en redes.</p>
-      </div>
-    </section>
-
     <section class="section bg-hundido" id="negocios" aria-labelledby="negocios-titulo">
       <div class="wrap">
         <div class="section-head reveal" style="margin-bottom:0">
@@ -258,23 +238,23 @@
 
         <div class="wide-shots">
           <figure class="shot reveal" style="grid-column:1/-1">
-            <div class="browser"><i aria-hidden="true"><b></b><b></b><b></b></i><img src="assets/img/agenda-recorte.webp" width="1044" height="554" loading="lazy" alt="Agenda de Barbería Dos Tijeras en el panel de Cupo: el equipo del día con tres profesionales y las citas en columnas por profesional."></div>
+            <div class="browser"><i aria-hidden="true"><b></b><b></b><b></b></i><img src="assets/img/agenda-recorte.webp" width="1280" height="1185" loading="lazy" alt="Agenda de Barbería Dos Tijeras en el panel de Cupo, viernes 4 de diciembre: tres profesionales con sus citas en columnas y la carga de cada uno con una barra."></div>
             <figcaption class="caption">Agenda por profesional. Datos de ejemplo.</figcaption>
           </figure>
           <div class="reveal">
             <h3>Compártela donde ya te escriben.</h3>
             <p class="lead">Cada negocio tiene su enlace de reservas. Desde «Compartir» lo copias, lo conviertes en un código QR, lo mandas en un mensaje listo para WhatsApp o correo, o pones el widget de reserva en tu propia web.</p>
             <figure class="shot">
-              <div class="browser"><i aria-hidden="true"><b></b><b></b><b></b></i><img src="assets/img/compartir-recorte.webp" width="842" height="496" loading="lazy" alt="Sección «Compartir» del panel de Cupo: código QR del enlace de reservas, con botones para descargarlo en SVG o PNG."></div>
+              <div class="browser"><i aria-hidden="true"><b></b><b></b><b></b></i><img src="assets/img/compartir-recorte.webp" width="860" height="608" loading="lazy" alt="Sección «Compartir» del panel de Cupo: el código QR del enlace de reservas, con botones para descargarlo en SVG o PNG."></div>
               <figcaption class="caption">Sección Compartir. Datos de ejemplo.</figcaption>
             </figure>
           </div>
           <div class="reveal">
             <h3>También en el teléfono.</h3>
-            <p class="lead">La app móvil, para iPhone y Android, lleva el panel del negocio y los mensajes con los clientes. Se está probando y todavía no está en las tiendas.</p>
+            <p class="lead">La app móvil, para iPhone y Android, lleva la agenda del negocio y los mensajes con los clientes. Se está probando y todavía no está en las tiendas.</p>
             <div class="phones2">
-              <figure class="shot shot-phone"><div class="shot-frame"><img src="assets/img/app-panel.webp" width="390" height="844" loading="lazy" alt="App de Cupo, panel de un negocio: citas de hoy, ocupación, cobrado en 7 días y accesos a clientes, servicios y resumen."></div></figure>
-              <figure class="shot shot-phone"><div class="shot-frame"><img src="assets/img/app-chat.webp" width="390" height="844" loading="lazy" alt="App de Cupo, chat con una propuesta de RD$ 3,200 y la opción de contraofertar."></div></figure>
+              <figure class="shot shot-phone"><div class="shot-frame"><img src="assets/img/app-agenda.webp" width="600" height="1298" loading="lazy" alt="App de Cupo, agenda del negocio, martes 1 de diciembre: 3 citas del día por RD$ 1,850 y la lista de citas con sus botones para completar, mover o cancelar."></div></figure>
+              <figure class="shot shot-phone"><div class="shot-frame"><img src="assets/img/app-chat.webp" width="600" height="1298" loading="lazy" alt="App de Cupo, chat con una propuesta de RD$ 3,200 y la opción de contraofertar."></div></figure>
             </div>
             <p class="caption">App móvil en pruebas. Datos de ejemplo.</p>
           </div>
@@ -381,11 +361,14 @@
     </section>
 
     <section class="closing" aria-labelledby="cierre-titulo">
-      <div class="wrap reveal">
-        <h2 id="cierre-titulo" class="t-display" style="font-size:clamp(2.2rem,7vw,4.2rem)">Cupo todavía no abre.</h2>
-        <p>Aún no hay fecha de apertura. Cuando abra, esta página lo dirá.</p>
-        <div class="cta-row"><a class="btn btn-outline" href="#top">Volver al inicio</a></div>
-        <!-- PILOTO (activar cuando haya número): reemplaza el botón anterior por <a class="btn btn-wa" href="https://wa.me/NUMERO?text=Hola%2C%20tengo%20un%20negocio%20en%20Santiago%20y%20quiero%20probar%20Cupo" rel="noopener">¿Tienes un negocio en Santiago? Buscamos 5 para el piloto</a> y el texto «Hoy buscamos 5 negocios de Santiago para el piloto.» -->
+      <div class="wrap">
+        <div class="closing-slab reveal">
+          <p class="eyebrow">Un cupo libre</p>
+          <div class="closing-slot"><h2 id="cierre-titulo">Cupo todavía no abre.</h2></div>
+          <p class="closing-note">Aún no hay fecha de apertura. Cuando abra, esta página lo dirá.</p>
+          <div class="cta-row"><a class="btn btn-cream" href="#top">Volver al inicio</a></div>
+          <!-- PILOTO (activar cuando haya número): reemplaza el botón anterior por <a class="btn btn-cream" href="https://wa.me/NUMERO?text=Hola%2C%20tengo%20un%20negocio%20en%20Santiago%20y%20quiero%20probar%20Cupo" rel="noopener">¿Tienes un negocio en Santiago? Buscamos 5 para el piloto</a> y el texto «Hoy buscamos 5 negocios de Santiago para el piloto.» -->
+        </div>
       </div>
     </section>
   </main>

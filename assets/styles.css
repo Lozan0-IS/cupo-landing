@@ -473,3 +473,50 @@ section { scroll-margin-top: 80px; }
   .device.xl { margin: 64px auto 132px; }
   .float-prop { bottom: 46px; }
 }
+
+/* ---- El cupo libre ---- */
+.stage-slot { width: 100%; max-width: 480px; margin-inline: auto; }
+.slotboard { background: var(--tinta); color: var(--crema); border-radius: 44px; padding: clamp(20px, 3.2vw, 32px); display: grid; gap: clamp(10px, 1.6vw, 14px); }
+.sb-head { display: flex; justify-content: space-between; gap: 12px; font-size: 14px; font-weight: 600; color: #c9c4b6; margin: 0 0 4px; }
+.sb-row { display: grid; grid-template-columns: auto 1fr; align-items: center; gap: clamp(12px, 2vw, 20px); }
+.sb-row b { font-size: clamp(2rem, 4.4vw, 3rem); font-weight: 800; letter-spacing: -0.045em; line-height: 1; font-variant-numeric: tabular-nums; min-width: 4.1ch; }
+.sb-taken { display: flex; align-items: center; min-height: 56px; padding: 0 22px; border-radius: 999px; background: #2b2a27; color: #a39e94; font-weight: 600; font-size: 15px; }
+.sb-slot { position: relative; display: flex; align-items: center; min-height: 72px; border-radius: 999px; background: var(--crema); color: var(--tinta); overflow: hidden; }
+.sb-label { padding: 0 24px; font-weight: 800; font-size: clamp(1.05rem, 2vw, 1.3rem); letter-spacing: -0.02em; }
+.sb-fill { position: absolute; inset: 0; display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 0 24px; background: var(--granate); color: #fff; font-weight: 800; font-size: clamp(1.05rem, 2vw, 1.3rem); letter-spacing: -0.02em; clip-path: inset(0 100% 0 0 round 999px); }
+.sb-fill .num { font-size: clamp(1rem, 1.8vw, 1.2rem); }
+.stage-slot .cap { margin-top: var(--s3); }
+@media (prefers-reduced-motion: no-preference) {
+  @keyframes llena { 0%, 30% { clip-path: inset(0 100% 0 0 round 999px); } 42%, 82% { clip-path: inset(0 0 0 0 round 999px); } 94%, 100% { clip-path: inset(0 100% 0 0 round 999px); } }
+  .sb-fill { animation: llena 9s ease-in-out infinite; }
+}
+@media (prefers-reduced-motion: reduce) { .sb-fill { clip-path: inset(0 0 0 0 round 999px); } .sb-label { visibility: hidden; } }
+
+/* Cierre dentro de la ranura */
+.closing-slab { background: var(--tinta); color: var(--crema); border-radius: 44px; padding: clamp(28px, 5vw, 56px); display: grid; gap: var(--s5); }
+.closing-slab .eyebrow { color: #c9c4b6; }
+.closing-slot { background: var(--crema); color: var(--tinta); border-radius: 999px; padding: clamp(16px, 3vw, 28px) clamp(24px, 4vw, 48px); }
+.closing-slot h2 { font-size: clamp(2rem, 6vw, 4.2rem); letter-spacing: -0.045em; line-height: 1; font-weight: 800; }
+.closing-note { color: #c9c4b6; font-size: 18px; max-width: 34em; margin: 0; }
+.btn-cream { background: var(--crema); color: var(--tinta); border-color: var(--crema); }
+.btn-cream:hover { background: #fff; }
+.closing .cta-row { margin-top: 0; }
+
+/* Texto mínimo legible dentro de las pantallas dibujadas (11 px) */
+.device { font-size: 12.5px; }
+.scr .sub, .tile small, .field small, .scr .stats small, .scr-bar small, .daypill, .note, .bubble, .input > span:first-child, .mini-card small { font-size: 11.5px; }
+.next .eyebrow, .prop header, .avatar { font-size: 11px; }
+.scr .p-h, .scr .h { font-size: 20px; font-weight: 800; letter-spacing: -0.03em; line-height: 1.1; }
+.daypill b { font-size: 15px; }
+.step .device { font-size: 13px; }
+.step .device .scr .h { font-size: 22px; }
+.sb-fill, .sb-fill span, .sb-label { white-space: nowrap; }
+.sb-fill { font-size: clamp(1rem, 1.55vw, 1.15rem); padding: 0 22px; }
+.sb-fill .num { font-size: clamp(0.95rem, 1.45vw, 1.1rem); }
+.stage-slot { max-width: 520px; }
+.slotboard .sb-row b { font-size: clamp(2rem, 4vw, 2.75rem); }
+.closing .closing-note { color: #c9c4b6; }
+.scr p.sub, .scr p.note, .scr .bubble { font-size: 12px; }
+.scr small, .tile small, .field small, .scr-bar small, .scr .stats small, .mini-card small, .daypill { font-size: 12px; }
+.next .eyebrow, .prop header, .avatar { font-size: 12px; }
+.field span, .scr-top, .scr .lbl, .pill { font-size: 12.5px; }
